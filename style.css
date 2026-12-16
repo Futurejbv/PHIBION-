@@ -2,6 +2,7 @@
 .main {
   background:#87CEEB;
   color:white;
+  boader:20px;
 }
 .btn {
   background:green;
