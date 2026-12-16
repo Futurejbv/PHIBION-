@@ -1,12 +1,13 @@
 <style>
-.main {
+.body
+{
   background:#87CEEB;
   color:white;
   boader:20px;
-}
+};
 .btn {
   background:green;
   color:black;
   font-size:21px;
-}
+};
 </style>
